@@ -1,0 +1,42 @@
+{
+  "_readme": "复制成 keys.json 再填。这个文件不要提交、不要外发、不要贴进对话。",
+
+  "network": {
+    "_note": "Clash 的混合端口。留空则全部直连。",
+    "proxy": "http://127.0.0.1:7890"
+  },
+
+  "llm": {
+    "primary": {
+      "label": "DeepSeek 原生（按量付费）",
+      "base_url": "https://api.deepseek.com/v1",
+      "api_key": ""
+    },
+    "fallback": {
+      "label": "opencode go 本地代理（127.0.0.1:8787）",
+      "base_url": "http://127.0.0.1:8787/v1",
+      "api_key": ""
+    }
+  },
+
+  "platforms": {
+    "active": "local",
+
+    "mastodon": {
+      "instance": "https://o3o.ca",
+      "access_token": "",
+      "tag": "读书"
+    },
+
+    "bluesky": {
+      "handle": "",
+      "app_password": ""
+    },
+
+    "qqbot": {
+      "_note": "bot.qq.com 创建机器人后拿到。AppSecret 等同密码，别贴进对话。",
+      "appid": "",
+      "secret": ""
+    }
+  }
+}

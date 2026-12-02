@@ -1,0 +1,19 @@
+# 凭据与本地状态，绝不提交
+keys.json
+.env
+state.db
+runs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 备份
+*.bak

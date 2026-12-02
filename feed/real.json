@@ -1,0 +1,242 @@
+[
+  {
+    "uri": "real://001",
+    "cid": "r001",
+    "author": "daily.bsky.social",
+    "text": "哈哈哈",
+    "at": "2026-12-02T08:01:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://002",
+    "cid": "r002",
+    "author": "foodie.bsky.social",
+    "text": "今天吃什么好呢",
+    "at": "2026-12-02T08:05:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://003",
+    "cid": "r003",
+    "author": "lottery.bsky.social",
+    "text": "转发抽三位送咖啡券，关注即可参与",
+    "at": "2026-12-02T08:09:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://004",
+    "cid": "r004",
+    "author": "changan.bsky.social",
+    "text": "今天把《长日将尽》看完了，结尾那段读了三次还是没懂他为什么要回去。",
+    "at": "2026-12-02T08:12:00Z",
+    "noise": false
+  },
+  {
+    "uri": "real://005",
+    "cid": "r005",
+    "author": "morning.bsky.social",
+    "text": "早上好",
+    "at": "2026-12-02T08:15:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://006",
+    "cid": "r006",
+    "author": "meme.bsky.social",
+    "text": "😂😂😂😂😂",
+    "at": "2026-12-02T08:18:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://007",
+    "cid": "r007",
+    "author": "video.bsky.social",
+    "text": "这个视频笑死我了，一定要看到最后",
+    "at": "2026-12-02T08:21:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://008",
+    "cid": "r008",
+    "author": "noodlehead.bsky.social",
+    "text": "楼下新开的面馆，汤头一般，但老板记得我上次点了什么，就还想再去。",
+    "at": "2026-12-02T08:24:00Z",
+    "noise": false
+  },
+  {
+    "uri": "real://009",
+    "cid": "r009",
+    "author": "checkin.bsky.social",
+    "text": "打卡第 47 天",
+    "at": "2026-12-02T08:27:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://010",
+    "cid": "r010",
+    "author": "gamer.bsky.social",
+    "text": "有没有人一起打游戏，缺两个",
+    "at": "2026-12-02T08:30:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://011",
+    "cid": "r011",
+    "author": "seller.bsky.social",
+    "text": "出个二手自行车，九成新，私信聊",
+    "at": "2026-12-02T08:33:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://012",
+    "cid": "r012",
+    "author": "loster.bsky.social",
+    "text": "忽然想起来三年前在豆瓣上看过一句话，说人老了就是不断失去解释自己的能力。现在找不到了。",
+    "at": "2026-12-02T08:36:00Z",
+    "noise": false
+  },
+  {
+    "uri": "real://013",
+    "cid": "r013",
+    "author": "cloud.bsky.social",
+    "text": "今天的云",
+    "at": "2026-12-02T08:39:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://014",
+    "cid": "r014",
+    "author": "night.bsky.social",
+    "text": "晚安",
+    "at": "2026-12-02T08:42:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://015",
+    "cid": "r015",
+    "author": "monday.bsky.social",
+    "text": "又是周一，不想上班",
+    "at": "2026-12-02T08:45:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://016",
+    "cid": "r016",
+    "author": "overthinker.bsky.social",
+    "text": "今天在公司被说\"你想太多了\"，我想了一下午这句话是什么意思。",
+    "at": "2026-12-02T08:48:00Z",
+    "noise": false
+  },
+  {
+    "uri": "real://017",
+    "cid": "r017",
+    "author": "case.bsky.social",
+    "text": "买了个新手机壳，挺好看的",
+    "at": "2026-12-02T08:51:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://018",
+    "cid": "r018",
+    "author": "handsome.bsky.social",
+    "text": "刚刚在电梯里看到一个帅哥",
+    "at": "2026-12-02T08:54:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://019",
+    "cid": "r019",
+    "author": "movie.bsky.social",
+    "text": "推荐大家去看这个电影，很好看",
+    "at": "2026-12-02T08:57:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://020",
+    "cid": "r020",
+    "author": "subwayreader.bsky.social",
+    "text": "地铁上看到一个人在看《卡拉马佐夫兄弟》，很想问他读到哪儿了，但没敢。",
+    "at": "2026-12-02T09:00:00Z",
+    "noise": false
+  },
+  {
+    "uri": "real://021",
+    "cid": "r021",
+    "author": "place.bsky.social",
+    "text": "在某某咖啡打卡",
+    "at": "2026-12-02T09:03:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://022",
+    "cid": "r022",
+    "author": "sleepless.bsky.social",
+    "text": "失眠第四天，已经分不清是睡不着还是不想睡。",
+    "at": "2026-12-02T09:06:00Z",
+    "noise": false
+  },
+  {
+    "uri": "real://023",
+    "cid": "r023",
+    "author": "ask.bsky.social",
+    "text": "有人知道这个怎么弄吗",
+    "at": "2026-12-02T09:09:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://024",
+    "cid": "r024",
+    "author": "news.bsky.social",
+    "text": "今日热点汇总，详情见链接",
+    "at": "2026-12-02T09:12:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://025",
+    "cid": "r025",
+    "author": "oldnotes.bsky.social",
+    "text": "刚发现我 2019 年写的读书笔记里预测的事，全错了。但当时的语气特别笃定。",
+    "at": "2026-12-02T09:15:00Z",
+    "noise": false
+  },
+  {
+    "uri": "real://026",
+    "cid": "r026",
+    "author": "emoji.bsky.social",
+    "text": "🌧️",
+    "at": "2026-12-02T09:18:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://027",
+    "cid": "r027",
+    "author": "follow.bsky.social",
+    "text": "求关注，互关必回",
+    "at": "2026-12-02T09:21:00Z",
+    "noise": true
+  },
+  {
+    "uri": "real://028",
+    "cid": "r028",
+    "author": "mothbooks.bsky.social",
+    "text": "我妈把我小时候的书全扔了，说占地方。我没说话。",
+    "at": "2026-12-02T09:24:00Z",
+    "noise": false
+  },
+  {
+    "uri": "real://029",
+    "cid": "r029",
+    "author": "cat.bsky.social",
+    "text": "楼下那只橘猫今天没来。",
+    "at": "2026-12-02T09:27:00Z",
+    "noise": false
+  },
+  {
+    "uri": "real://030",
+    "cid": "r030",
+    "author": "weather.bsky.social",
+    "text": "今天天气好得让人心慌。",
+    "at": "2026-12-02T09:30:00Z",
+    "noise": false
+  }
+]
